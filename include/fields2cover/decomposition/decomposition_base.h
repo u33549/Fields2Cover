@@ -61,8 +61,11 @@ class DecompositionBase {
 /// ground already inside the field, not the raw boundary.
 /// @param cells Cells about to be decomposed.
 /// @param robot Robot doing the coverage.
+/// @param detail_share Part of the coverage width a border detail has to
+///        exceed to survive.
 /// @return The same cells with border detail below the threshold removed
-F2CCells simplifyForDecomposition(const F2CCells& cells, const F2CRobot& robot);
+F2CCells simplifyForDecomposition(const F2CCells& cells, const F2CRobot& robot,
+    double detail_share = 0.6);
 
 }  // namespace f2c::decomp
 
